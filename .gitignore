@@ -1,0 +1,12 @@
+
+# docs/ is private: decisions, audits, deliverables, notes, state.yaml, html
+docs/*
+
+# except reference/: external sources and architecture diagrams
+!docs/reference/
+
+# scanner output: the SQLite database and thumbnails
+data/
+
+# Swift build output
+scanner/.build/
